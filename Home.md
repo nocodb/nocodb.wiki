@@ -1,1 +1,1 @@
-Welcome to the xmysql wiki!
+Welcome to the NocoDB wiki!
